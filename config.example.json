@@ -1,0 +1,31 @@
+{
+  "credentials": {
+    "api_key": "",
+    "access_key": "",
+    "secret_key": ""
+  },
+  "model": {
+    "endpoint_id": "",
+    "fallback_name": "seedance-2-0-260128"
+  },
+  "defaults": {
+    "ratio": "16:9",
+    "duration": 5,
+    "resolution": "720p",
+    "generate_audio": true,
+    "watermark": true
+  },
+  "polling": {
+    "interval_sec": 10,
+    "max_attempts": 90
+  },
+  "asset_library": {
+    "host": "ark.ap-southeast-1.byteplusapi.com",
+    "region": "ap-southeast-1",
+    "service": "ark",
+    "version": "2024-01-01",
+    "default_project": "default",
+    "asset_poll_interval_sec": 5,
+    "asset_poll_max_attempts": 36
+  }
+}
